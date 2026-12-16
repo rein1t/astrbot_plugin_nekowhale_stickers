@@ -103,7 +103,7 @@ def _human(size: float) -> str:
 
 @register(
     PLUGIN_NAME,
-    "in1t1a1",
+    "in1t",
     "大肥鱼表情包：每条回复自动配张图，素材按需从官方站下载；附语义搜图与贴字表情",
     PLUGIN_VERSION,
 )
