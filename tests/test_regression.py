@@ -1,6 +1,6 @@
 """标准库回归：从真实源码 AST 提取核心函数，不加载 AstrBot。
 
-运行：python -m unittest discover -s _plugins/astrbot_plugin_nekowhale_stickers/tests -v
+运行：python -m unittest discover -s plugins/astrbot_plugin_nekowhale_stickers/tests -v
 """
 from __future__ import annotations
 

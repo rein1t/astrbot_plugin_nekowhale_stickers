@@ -20,12 +20,12 @@
 **方式一（推荐）**：AstrBot 面板 → 插件 → **「通过 Git 克隆安装」**，填
 
 ```text
-https://github.com/thermallemon/astrbot_plugin_nekowhale_stickers
+https://github.com/rein1t/astrbot_plugin_nekowhale_stickers
 ```
 
 > 「从链接安装」入口走 httpx 直接下 zip，要填归档地址（见方式二），别填仓库主页。
 
-**方式二**：下载仓库 zip（`https://github.com/thermallemon/astrbot_plugin_nekowhale_stickers/archive/refs/heads/main.zip`）
+**方式二**：下载仓库 zip（`https://github.com/rein1t/astrbot_plugin_nekowhale_stickers/archive/refs/heads/main.zip`）
 → 面板「上传安装」→ 选 zip。
 
 要求：AstrBot **>= 4.11.0**。**不需要 Node**，贴字表情是纯 Python 渲染。
